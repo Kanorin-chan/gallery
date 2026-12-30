@@ -1,8 +1,8 @@
 # Gallery
 
-**Tired of AI feature and slow photo loading?**
+**Tired of AI features and slow photo loading?**
 
-A plain, fast photo and video gallery for Android. No AI, no cloud, no accounts, no ads, and it doesn't even ask for internet access. It opens on your photos, shows every one of them, and gets out of the way.
+A fast, offline photo and video gallery app for Android, free and open source. No AI, no cloud, no accounts, no ads, and it doesn't even ask for internet access. It opens on your photos, shows every one of them, and gets out of the way.
 
 <p align="center">
   <img src="docs/screenshots/all.png" width="30%" alt="All view: timeline grid">
@@ -48,6 +48,23 @@ A plain, fast photo and video gallery for Android. No AI, no cloud, no accounts,
 **Photo viewer**
 - Pinch or double-tap to zoom, swipe for the next one.
 - Swipe up for the details: dates, size, resolution, camera settings and location.
+
+## Quick answers
+
+**Is there an Android gallery app with no ads and no cloud?**
+Yes, this one. No ads, no account, and your photos stay on your phone.
+
+**Can it upload my photos?**
+No. It never asks Android for internet permission, so it can't go online.
+
+**Does it scan my photos with AI?**
+No. There is no face, object or text recognition in it.
+
+**My gallery doesn't show all my photos. Will this one?**
+That is why I made it. It looks through every folder itself instead of trusting Android's list. Check *Hidden folders* too.
+
+**Can it replace Google Photos?**
+For looking at, sorting and deleting what is on your phone, yes. It does not back anything up.
 
 ## Install
 
